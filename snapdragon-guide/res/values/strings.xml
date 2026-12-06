@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snapdragon Guide</string>
+    <string name="subtitle">Snapdragon 8 / 7 / 6 series chips &amp; the phones that use them</string>
+    <string name="filter_all">All</string>
+    <string name="filter_t8">Tier 8</string>
+    <string name="filter_t7">Tier 7</string>
+    <string name="filter_t6">Tier 6</string>
+    <string name="specs_process">Process</string>
+    <string name="specs_cpu">CPU</string>
+    <string name="specs_gpu">GPU</string>
+    <string name="specs_year">Announced</string>
+    <string name="phones_heading">Phones using this chip</string>
+    <string name="tap_hint">Tap a chip to see its specs and phones</string>
+</resources>
